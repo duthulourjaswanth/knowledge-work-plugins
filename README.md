@@ -1,3 +1,16 @@
+## About this repo
+
+**Knowledge Work Plugins** is Anthropic's own collection of Claude plugins, one per job role. Each plugin bundles skills (know-how Claude uses automatically), slash commands, and connections to the tools that role uses. They're built for Claude Cowork and also work in Claude Code. Everything is plain markdown and JSON, so you can edit a plugin to fit how you work.
+
+- **Most useful for you:** **marketing** (campaign plans, content drafts, brand review, competitor briefs, email sequences, SEO audit, performance reports), **small-business** (ads, social content engine, lead finder, proposals, invoices, cash flow, review reputation, SEO/AI visibility) for GRAANS and clients, **sales** (prospect research, call prep, outreach) and **design** (design critique, UX copy, design systems).
+- **Also included:** productivity, customer-support, product-management, legal, finance, data, enterprise-search, engineering, human-resources, operations, bio-research, and partner-built plugins (Apollo, Common Room, Slack, Zoom, brand-voice).
+- **How to install (Claude Code):** `claude plugin marketplace add anthropics/knowledge-work-plugins`, then e.g. `claude plugin install marketing@knowledge-work-plugins`. In Claude Cowork / claude.ai, install them from claude.com/plugins.
+- **How to use:** skills switch on by themselves when relevant, or call a command such as `/sales:call-prep`. Connect tools like HubSpot, Canva, Figma, Notion or Slack for the best results.
+- **Good to know:** official and free (Apache 2.0). Anthropic doesn't accept pull requests here; customise your own copy instead with the cowork-plugin-management plugin.
+- **Folders:** skills, marketing, business. Forked from [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins).
+
+---
+
 # Knowledge Work Plugins
 
 > [!IMPORTANT]
